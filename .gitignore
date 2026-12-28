@@ -8,3 +8,6 @@
 Thumbs.db
 __pycache__/
 stls/.*.log
+
+# środowisko Python (odtwarzać z tools/rysunek/requirements.txt)
+.venv/
